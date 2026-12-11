@@ -1,30 +1,136 @@
-  html{
-  
-  
-  color: white;
-}
-body{
-  background-color: #000000;
+
+body
+{
+  color: green;
+  background-image: url(Digital_rain_animation_small_letters_clear.gif);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+.B2
+{
+  background-color: black;
+}
 
-.first{
+.Contain1
+{
+  max-width: 1400px;
+  margin: 0 auto;
+  border-width: 3px ;
+  border-style: solid; 
+  border-color: rgb(36, 160, 88);
+  padding: 15px;
+  background-color: #f5f9fb;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+
+}
+
+.Contain2
+{
+  max-width: 1400px;
+  margin: 0 auto;
+  border-width: 3px ;
+  border-style: solid; 
+  border-color: rgb(36, 160, 88);
+  padding: 15px;
+  background-color: #000000;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+
+}
+
+
+p
+{
   color: #b9a47e;
-  margin-right: 700px;
 }
 
-.second{
-  color: #b9a47e;
-  margin-right: 700px;
+h1
+{
+  text-align: center;
+  Background-color: rgb(238, 233, 233);
+  color: black;
+  border-color: Black;
+  border-radius: 5px;
+  cursor: pointer;
+  border-width: 2px;
+  border-style: solid;
+  font-weight: bold;
+  font-size: 50px;
 }
-.HHH{
-  color: rgb(145, 148, 2);
-
+.RORO
+{
+ height: 35px;
+ width: 35px;
+}
+.nav
+{
+  height: 27px;
+  width: 27px;
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
 }
 
-h1{
-  color: #8aa9ae;
-  font-family: 'Times New Roman', Times, serif;
+.buttons3
+{
+  text-decoration: line-through;
+}
+.asidebox,.bsidebox
+{
+font-size:14px;
+height:450px;
+padding-bottom:20px;
+padding-left:20px;
+padding-right:20px;
+padding-top:20px;
+width:225px;
+display: inline-block;
+vertical-align: top;
+border-style: solid;
+border-color: green;
+}
+.HPLC
+{
+  width: 220px;
+  height: 400px; 
+}
+.Btext
+{
+margin: 0;
+}
+
+.Middlebox
+{
+height:500px;
+width:820px;
+display: inline-block; 
+}
+
+.bottombox
+{
+  display: block;
+  width: 1400px;
+  height: 300px;
+  border-style: solid;
+  border-color: green;
+}
+
+.PLCbox1
+{
+  vertical-align: top;
+  margin: 3px;
+  display: inline-block;
+}
+.SizeI
+{
+  height: 180px;
+  width: 180px;
+}
+
+
+li
+{
+  box-sizing: relative;
 }
 
 h2{
@@ -44,19 +150,8 @@ h4{
 ul{
   color: green;
 }
-div{
-  width: 100px;
-  height: 50px;
-  background-color: #d6cfbd;
-  border: solid;
-  border-color: #8aa9ae;
-  padding:7px 16px ;
-  color: #8aa9ae;
-  margin-left: 300px;
-
-}
-
-Button{
+.Buttons5,.Buttons6
+{
   background-color: #5c828c;
   color: rgb(255, 255, 255);
   border: solid;
@@ -65,9 +160,20 @@ Button{
   border-radius: 10px;
   cursor: pointer;
   transition: box-shadow 2s;
-  margin-left: 20px;
- }
+  margin: 10px;
+  display: inline-block;
+
+}
+
+
+
+.pp1,.pp2
+{
+  display: inline-block;
+}
+
 
 button:hover{
   box-shadow: 10px 10px 10px rgba(255, 255, 255, 0.5);
+  display: block;
 }
